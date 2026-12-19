@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050914">
+<meta name="description" content="Infinity — beyond limits. Explore Infinity Script, Infinity PC Bypasser, and Infinity Streamer Script.">
+<title>Infinity — Beyond Limits</title>
+<style>
+:root{--bg:#040812;--panel:rgba(7,16,35,.88);--blue:#1677ff;--cyan:#53bdff;--text:#f5f8ff;--muted:#a0aec7;--line:rgba(77,151,255,.3)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:#040812;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 50% 10%,rgba(0,91,255,.25),transparent 38%),radial-gradient(ellipse at 8% 58%,rgba(0,90,255,.17),transparent 35%),radial-gradient(ellipse at 90% 75%,rgba(0,130,255,.13),transparent 32%),linear-gradient(#040812,#07152e 58%,#030711)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.48;background-image:radial-gradient(1px 1px at 8% 14%,#d8eaff 99%,transparent),radial-gradient(1px 1px at 21% 68%,#8ec5ff 99%,transparent),radial-gradient(1.5px 1.5px at 37% 28%,#fff 99%,transparent),radial-gradient(1px 1px at 56% 12%,#a8d4ff 99%,transparent),radial-gradient(1px 1px at 74% 61%,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 91% 24%,#9dcaff 99%,transparent),radial-gradient(1px 1px at 83% 88%,#fff 99%,transparent);background-size:430px 370px}
+a{color:inherit;text-decoration:none}
+.nav-wrap{position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(130,170,255,.14);background:rgba(3,8,19,.8);backdrop-filter:blur(18px)}
+nav{max-width:1180px;margin:auto;padding:15px 25px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.045em;font-size:19px}
+.brand-mark{width:40px;height:30px;display:block}
+.nav-links{display:flex;align-items:center;gap:29px;color:#b5c4dc;font-size:13px}
+.nav-links a:hover{color:white}
+.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid rgba(89,157,255,.5);border-radius:9px;padding:11px 16px;background:linear-gradient(135deg,#1678ff,#1747ca);color:white;font-weight:750;font-size:13px;box-shadow:0 7px 28px rgba(0,94,255,.2);transition:.2s}
+.nav-cta:hover,.button:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.hero{max-width:1180px;margin:auto;min-height:540px;padding:75px 25px 62px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.hero:before{content:"";position:absolute;z-index:-1;top:95px;width:min(850px,90vw);height:290px;border-radius:50%;border:1px solid rgba(43,130,255,.23);box-shadow:0 0 80px rgba(0,94,255,.13),inset 0 0 65px rgba(0,94,255,.08);transform:rotate(-8deg)}
+.hero-logo{width:115px;height:86px;margin-bottom:9px;filter:drop-shadow(0 0 24px rgba(0,119,255,.35))}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#9bcaff;font-size:10px;letter-spacing:.21em;text-transform:uppercase;font-weight:850;border:1px solid rgba(75,145,255,.3);border-radius:99px;padding:9px 14px;background:rgba(18,72,155,.15)}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:#3e9cff;box-shadow:0 0 12px #3e9cff}
+h1{font-size:clamp(46px,8vw,84px);letter-spacing:-.075em;line-height:.95;margin:20px 0 12px}
+.gradient{background:linear-gradient(100deg,#fff 10%,#9bcfff 48%,#2677ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{color:#9fcaff;letter-spacing:.31em;text-transform:uppercase;font-size:12px;font-weight:700}
+.hero p{color:var(--muted);max-width:620px;font-size:15px;line-height:1.8;margin:20px auto 25px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.button.secondary{background:rgba(13,25,49,.65);box-shadow:none;border-color:rgba(150,180,230,.25);color:#dbe8ff}
+.section{max-width:1180px;margin:auto;padding:53px 25px 85px}
+.section-head{text-align:center;margin:0 auto 35px;max-width:650px}
+.kicker{color:#56a8ff;text-transform:uppercase;font-size:10px;font-weight:850;letter-spacing:.22em}
+h2{font-size:clamp(31px,4vw,45px);letter-spacing:-.055em;margin:11px 0}
+.section-head p{color:var(--muted);line-height:1.7;margin:0;font-size:13px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.project{position:relative;overflow:hidden;min-height:420px;padding:24px 22px 21px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(155deg,rgba(12,27,57,.93),rgba(4,11,25,.94));box-shadow:0 18px 55px rgba(0,0,0,.25);display:flex;flex-direction:column}
+.project:before{content:"";position:absolute;width:190px;height:190px;right:-100px;top:-110px;border-radius:50%;background:#0874ff;filter:blur(75px);opacity:.24}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:24px}
+.project-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;border:1px solid rgba(75,151,255,.32);background:rgba(22,105,255,.14);color:#80bdff}
+.project-icon svg{width:22px;height:22px}
+.status{font-size:9px;text-transform:uppercase;letter-spacing:.13em;font-weight:850;color:#9ccaff;border:1px solid rgba(81,155,255,.36);background:rgba(20,99,222,.16);border-radius:99px;padding:7px 10px}
+.status.soon{color:#b9c4d6;border-color:rgba(180,196,220,.2);background:rgba(180,196,220,.08)}
+.project h3{font-size:22px;letter-spacing:-.045em;margin:0 0 12px}
+.project p{color:#a6b4cb;font-size:12.5px;line-height:1.75;margin:0 0 14px}
+.features{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 20px}
+.features span{font-size:9px;color:#c0dcff;padding:7px 9px;border:1px solid rgba(96,156,255,.2);border-radius:6px;background:rgba(18,70,145,.15)}
+.project-bottom{margin-top:auto;padding-top:16px;border-top:1px solid rgba(130,170,255,.14);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:10px;color:#91a4c2}.price strong{display:block;color:white;font-size:17px;letter-spacing:-.03em;margin-top:4px}
+.project-link{font-size:11px;font-weight:850;color:#8ac4ff}
+.feature-band{margin-top:42px;padding:29px;border:1px solid rgba(80,145,255,.22);border-radius:15px;background:radial-gradient(ellipse at 50% 0%,rgba(18,93,222,.19),transparent 70%),rgba(8,17,36,.78);text-align:center}
+.feature-band h3{margin:0 0 9px;font-size:20px;letter-spacing:-.03em}.feature-band p{color:var(--muted);font-size:12.5px;line-height:1.7;margin:0 auto;max-width:650px}
+.discord{margin:0 auto 75px;max-width:1180px;padding:0 25px}
+.discord-inner{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:28px 31px;border:1px solid rgba(68,145,255,.3);border-radius:15px;background:radial-gradient(ellipse at 10% 50%,rgba(13,100,255,.18),transparent 48%),rgba(5,13,29,.8)}
+.discord-copy h3{font-size:21px;margin:0 0 5px}.discord-copy p{font-size:12px;color:var(--muted);margin:0;line-height:1.6}
+.discord-button{white-space:nowrap}
+footer{border-top:1px solid rgba(130,170,255,.12);padding:25px;color:#71839f;font-size:10px}
+.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-brand{color:#dbe8ff;font-weight:850;letter-spacing:.12em}
+@media(max-width:850px){.projects{grid-template-columns:1fr;max-width:620px;margin:auto}.project{min-height:350px}.hero{min-height:500px}}
+@media(max-width:560px){nav{padding:13px 17px}.nav-links{gap:13px;font-size:11px}.nav-cta{display:none}.hero{padding:68px 19px 55px;min-height:490px}.hero p{font-size:13px}.section{padding:45px 17px 65px}.discord-inner{align-items:flex-start;flex-direction:column;padding:23px}.footer-inner{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<div class="nav-wrap"><nav>
+  <a class="brand" href="#home" aria-label="Infinity home">
+    <svg class="brand-mark" viewBox="0 0 120 70" fill="none" aria-hidden="true"><defs><linearGradient id="brandGrad" x1="0" y1="0" x2="120" y2="70"><stop stop-color="#58c5ff"/><stop offset=".52" stop-color="#147aff"/><stop offset="1" stop-color="#123edb"/></linearGradient></defs><path d="M58 35C44 17 32 12 20 18 7 25 7 46 21 53c15 8 28-5 39-18l20-23c11-12 25-13 34-4 12 12 5 33-9 42-14 9-29 1-43-15L58 35Z" stroke="url(#brandGrad)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 35c14 18 26 23 38 17" stroke="#4db8ff" stroke-width="4" stroke-linecap="round"/></svg>
+    <span>infinity</span>
+  </a>
+  <div class="nav-links"><a href="#projects">projects</a><a href="https://discord.gg/2mRngJPKvB" target="_blank" rel="noopener">discord</a><a href="#about">about</a></div>
+  <a class="nav-cta" href="https://discord.gg/2mRngJPKvB" target="_blank" rel="noopener">join discord ↗</a>
+</nav></div>
+<main>
+<section class="hero" id="home">
+  <svg class="hero-logo" viewBox="0 0 240 140" fill="none" aria-label="Infinity symbol"><defs><linearGradient id="heroGrad" x1="0" y1="0" x2="240" y2="140"><stop stop-color="#66d0ff"/><stop offset=".48" stop-color="#167aff"/><stop offset="1" stop-color="#153cdd"/></linearGradient></defs><path d="M119 70C91 32 65 19 42 31 12 46 12 94 42 109c31 16 57-11 78-39l40-48c23-27 52-28 71-8 24 25 10 68-18 87-29 19-60 2-89-31L119 70Z" stroke="url(#heroGrad)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M121 70c27 36 53 46 76 35" stroke="#59c4ff" stroke-width="5" stroke-linecap="round"/></svg>
+  <div class="eyebrow">three projects · one vision</div>
+  <h1>infinity<span class="gradient">.</span></h1>
+  <div class="tagline">beyond limits</div>
+  <p>innovative projects. unmatched ambition. built for the football community. explore what's here, what's in early access, and what's coming next.</p>
+  <div class="hero-actions"><a class="button" href="#projects">explore projects ↓</a><a class="button secondary" href="https://discord.gg/2mRngJPKvB" target="_blank" rel="noopener">join our discord ↗</a></div>
+</section>
+<section class="section" id="projects">
+  <div class="section-head"><div class="kicker">the infinity lineup</div><h2>our <span class="gradient">projects</span></h2><p>three projects, each built to bring something different to the football experience.</p></div>
+  <div class="projects">
+    <article class="project">
+      <div class="project-top"><div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5z"/><path d="m3 8.5 9 4.7 9-4.7M12 13.2V20"/></svg></div><span class="status">early access</span></div>
+      <h3>infinity script</h3>
+      <p>the #1 football fusion script. it performs better than competitors such as yuna and aki. the QBA is beyond capability, with top performance and new features like smart pass that make the experience even stronger.</p>
+      <div class="features"><span>advanced QBA</span><span>smart pass</span><span>high performance</span></div>
+      <div class="project-bottom"><div class="price">EARLY ACCESS PRICE<strong>$5 or 500 robux</strong></div><a class="project-link" href="https://discord.gg/2mRngJPKvB" target="_blank" rel="noopener">get access ↗</a></div>
+    </article>
+    <article class="project">
+      <div class="project-top"><div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 19v2m8-2v2M7 9h10M7 13h6"/></svg></div><span class="status soon">coming soon</span></div>
+      <h3>infinity pc bypasser</h3>
+      <p>introducing the infinity.win PC bypass, designed to bypass Trinity, also known as the PC checker. it is intended to provide an additional layer of privacy for users participating in leagues.</p>
+      <p>a big addition to infinity.win and another step toward improving the overall experience for our users.</p>
+      <div class="features"><span>Trinity / PC checker</span><span>league-focused</span><span>privacy</span></div>
+      <div class="project-bottom"><div class="price">EXPECTED PRICE<strong>$15 lifetime</strong></div><span class="project-link">coming soon</span></div>
+    </article>
+    <article class="project">
+      <div class="project-top"><div class="project-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5m8-5v5M7 14h3m4 0h3m-10 3h3"/></svg></div><span class="status soon">coming soon</span></div>
+      <h3>infinity streamer script</h3>
+      <p>customize your entire football experience with field and scoreboard customization. change field logos, scoreboard logos, and more to match your own theme or branding.</p>
+      <p>an automated scoreboard system keeps track of scores, downs, quarters, and other important game information, without needing to update everything manually.</p>
+      <div class="features"><span>field customization</span><span>scoreboard editor</span><span>score automation</span></div>
+      <div class="project-bottom"><div class="price">EXPECTED PRICE<strong>500 robux or $5</strong></div><span class="project-link">coming soon</span></div>
+    </article>
+  </div>
+  <div class="feature-band" id="about"><h3>one name. <span class="gradient">more to come.</span></h3><p>infinity.win is always looking to build, improve, and introduce new ideas. this is just the beginning.</p></div>
+</section>
+<section class="discord"><div class="discord-inner"><div class="discord-copy"><h3>join the <span class="gradient">infinity community</span></h3><p>get updates on early access, upcoming releases, and everything we're working on.</p></div><a class="button discord-button" href="https://discord.gg/2mRngJPKvB" target="_blank" rel="noopener">join our discord ↗</a></div></section>
+</main>
+<footer><div class="footer-inner"><div class="footer-brand">∞ &nbsp; INFINITY</div><div>BEYOND LIMITS</div><div>© 2026 infinity.win</div></div></footer>
+</body></html>
